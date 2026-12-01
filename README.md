@@ -1,4 +1,4 @@
-v# Hi, I'm Piyumi Himasha! 👋
+Hi, I'm Piyumi Himasha! 👋 
 
 🎓 BICT (Hons) | AI/ML Enthusiast
 
